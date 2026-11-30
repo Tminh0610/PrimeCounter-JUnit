@@ -1,3 +1,4 @@
+package org.example;
 class PositiveCounter {
 
     public static int countPositive(int[] numbers) {
@@ -20,4 +21,3 @@ class PositiveCounter {
         System.out.println("So luong so nguyen duong: " + result);
     }
 }
-
